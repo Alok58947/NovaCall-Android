@@ -1,0 +1,28 @@
+# Built application files
+*.apk
+*.aab
+
+# Gradle files
+/build/
+/.gradle/
+/gradle/caches/
+/gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+/local.properties
+/gradle.properties
+
+# IDE files
+/.idea/
+/*.iml
+
+# OS files
+/.DS_Store
+/win32/
+
+# Gradle cache
+/gradle/
+
+# Sensitive data
+!**/*.env
+!.env.example

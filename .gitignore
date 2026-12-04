@@ -5,7 +5,6 @@
 # Gradle files
 /build/
 /.gradle/
-/gradle/caches/
 /gradle/wrapper/gradle-wrapper.jar
 
 # Local configuration
@@ -20,9 +19,30 @@
 /.DS_Store
 /win32/
 
-# Gradle cache
-/gradle/
-
 # Sensitive data
-!**/*.env
+**.env
 !.env.example
+
+# Keystore files
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Firebase/google services
+google-services.json
+
+# Caches
+/.gradle/caches/
+
+# Native build
+/cpp-build/
+/obj/
+/out/
+
+# Pre-built artifacts
+!app/build/outputs/apk/debug/app-debug.apk
+!app/build/outputs/apk/release/app-release.apk
+
+# Gradle wrapper (managed separately)
+/gradle/
